@@ -33,7 +33,7 @@ jobs:
         with:
           repository: "sass/dart-sass"
           latest: true
-          filename: "dart-sass-*-linux-x64.tar.gz"
+          fileName: "dart-sass-*-linux-x64.tar.gz"
           tarBall: false
           zipBall: false
           extract: true
