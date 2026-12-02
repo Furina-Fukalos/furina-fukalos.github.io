@@ -65,12 +65,6 @@ hugo
 
 ---
 
-## 许可
-
-当前仓库未在根目录添加 LICENSE 文件；如果你希望开源或允许他人复用，请考虑添加合适的许可证（例如 MIT）。
-
----
-
 ## 联系我
 
 - GitHub: https://github.com/Furina-Fukalos
